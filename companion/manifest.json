@@ -1,0 +1,32 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "rgblink-x3",
+	"name": "rgblink-x3",
+	"shortname": "X3",
+	"description": "Controls an RGBlink Venus X3",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-rgblink-x3.git",
+	"bugs": "https://github.com/bitfocus/companion-module-rgblink-x3/issues",
+	"maintainers": [
+		{
+			"name": "Krzysztof Foszcz",
+			"email": "foszczkrzysztof@gmail.com"
+		},
+		{
+			"name": "Marcin Gumułka",
+			"email": "marcingum@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "RGBlink",
+	"products": ["Venus X3"],
+	"keywords": ["Video processor", "Presentation switcher"]
+}
